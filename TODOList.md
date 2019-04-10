@@ -1,0 +1,2 @@
+# 练习列表
+-  新建一个模块，取名feature_list，在该模块内新建一个Activity并使用RecyclerView写一个列表，列表条目内容随意，最后在主模块(即app)中增加一个按钮并可以点击跳转到该模块内的Activity并展示列表
